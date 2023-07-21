@@ -2,7 +2,7 @@
     1. [Instructions for new contributors](Instructions-for-new-contributors)
 2. [Installation Instructions](Installation-Instructions)
     1. [Running GraphSpace Locally](Running-GraphSpace-Locally)
-    2. [Running Graphspace Locally using Docker & Docker‐Compose](Running Graphspace using Docker & Docker‐Compose)
+    2. [Running Graphspace Locally using Docker & Docker‐Compose](Running-Graphspace-using-Docker-&-Docker‐Compose)
     3. [Running GraphSpace on Apache](Running-GraphSpace-on-Apache)
 2. [Google Summer of Code (GSoC)](gsoc)
     1. [Instructions for Potential GSoC Students](Instructions-for-Potential-GSoC-Students)
